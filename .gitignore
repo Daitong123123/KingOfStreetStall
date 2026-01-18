@@ -58,15 +58,6 @@ TestResults/
 # Trae AI生成的文件
 .trae/
 
-# 只保留必要的目录和文件
-# Unity项目核心目录
-!Assets/
-!Assets/**/*
-!Packages/
-!Packages/**/*
-!ProjectSettings/
-!ProjectSettings/**/*
-
 # 文档和配置文件
 !README.md
 !README.*
@@ -76,18 +67,35 @@ TestResults/
 !CHANGELOG.*
 !.gitignore
 
-# 允许所有根目录下的文档文件
+# 允许所有文档文件，无论位置
 !*.md
 !*.txt
 !*.pdf
 !*.docx
 !*.xlsx
+!*.doc
+!*.xls
+!*.ppt
+!*.pptx
 
 # 允许所有文档目录下的文件
 !Docs/
 !Docs/**/*
 !Documentation/
 !Documentation/**/*
+!Doc/
+!Doc/**/*
+!Manual/
+!Manual/**/*
+
+# 只保留必要的目录和文件
+# Unity项目核心目录
+!Assets/
+!Assets/**/*
+!Packages/
+!Packages/**/*
+!ProjectSettings/
+!ProjectSettings/**/*
 
 # 排除特定文件
 debug.log
