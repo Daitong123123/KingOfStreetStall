@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 370e2e9258569a543978835586b4dc83, type: 3}
+  m_Name: Knife
+  m_EditorClassIdentifier: 
+  toolID: 
+  toolName: 
+  toolSprite: {fileID: 0}
+  toolDescription: 
+  supportedOperations: 01000000
+  defaultOperationTime: 2
+  requiresFoodOccupation: 1
+  maxFoodCapacity: 1
+  operationStartSound: {fileID: 0}
+  operationCompleteSound: {fileID: 0}
+  operationFailSound: {fileID: 0}
